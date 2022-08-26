@@ -28,13 +28,13 @@ Dataspells is web based platform that takes the most beloved and recognized feat
 
 - In house file browsing system
 
-- Stickers, which can be purchased to use personally or to be made permanently in Dataspells for everyone. There will be stock/free stickers for users to play with as well as a request function for more. 
+- Stickers, which can be purchased to use personally or to be made permanently in Dataspells for everyone. There will be stock/free stickers for users to play with as well and a request function to produce more, meeting Dataspells aesthetic guidelines . 
 
 - RPG: some sort of roguelike RPG that allows you to travel through Dataspells for whatever reason
 
 - Crypto currency of some sort (NOT REQUIRED)
 
-- Storefronts. Allow users to sell shit through our interface IE Neopets stores but people can sell their own shit.
+- Storefronts. Allow users to sell shit through our interface IE 'Neopets' storefronts, what can we sold is still to be figured out.
 
 ![Dataspells.org Canvas](https://i.imgur.com/zak3CIz.png)
 
