@@ -34,7 +34,7 @@ Dataspells is web based platform that takes the most beloved and recognized feat
 
 - Crypto currency of some sort (NOT REQUIRED)
 
-- Storefronts. Allow users to sell shit through our interface IE 'Neopets' storefronts, what can we sold is still to be figured out.
+- Storefronts. Allow users to sell shit through our interface IE 'Neopets' storefronts, what can be sold is still to be decided.
 
 ![Dataspells.org Canvas](https://i.imgur.com/zak3CIz.png)
 
