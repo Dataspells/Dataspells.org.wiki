@@ -63,6 +63,6 @@ Dataspells is web based platform that takes the most beloved and recognized feat
 ![dataspells.org](https://i.imgur.com/bajo6LK.gif)
 
 **------Distant------**
-- Everything not listed
+- Everything not listed in Beta/Next
 
 ![dataspells.org](https://i.imgur.com/J8zVoxw.png)
