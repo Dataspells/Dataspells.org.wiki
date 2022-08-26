@@ -6,7 +6,7 @@ Dataspells is web based platform that takes the most beloved and recognized feat
 
 
 **------Features------**
-- Each "Dataspell" is listed in a catalogue similar to Chan sites and feature on a "Spellcard" that can be customized in several different ways by the creator of the Dataspell. 
+- Each "Dataspell" is listed in a catalogue similar to Chan sites and is featured on a unique "Spellcard" that can be customized in several different ways by its creator.
 
 - Clicking any of these Dataspells enters an infinitely scrolling canvas displayed for multiple users at once. They can utilize several tools that can be either be enabled or disabled by the creator of the Dataspell.
 
