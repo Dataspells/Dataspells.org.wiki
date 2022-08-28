@@ -66,6 +66,6 @@ Dataspells is web based platform that takes the most beloved and recognized feat
 - Everything not listed in Beta/Next
 - Dataspells WEBMMO
 
-![dataspells.org](https://imgur.com/JFQjMCH)
+![dataspells.org](https://i.imgur.com/JFQjMCH.png)
 
-![dataspells.org](https://imgur.com/ZojSRp1)
+![dataspells.org](https://i.imgur.com/ZojSRp1.png)
