@@ -68,19 +68,19 @@ Item Rarity:
 
 ### Weapons
 *  Swords
-*  - Medium/high damage, Medium speed, Some for melee, some for magic
+   - Medium/high damage, Medium speed, Some for melee, some for magic
 *  Shields
-*   - Heavy defense/resistance increase, bonus to Spells/Wands/Crossbows
+    - Heavy defense/resistance increase, bonus to Spells/Wands/Crossbows
 *  Maces
-*   - Heavy AOE damage, Slow speed, bonus to healing + all spells
+    - Heavy AOE damage, Slow speed, bonus to healing + all spells
 *  Halberd
-*   - Medium/Fast speed, Medium Damage, bonus to spells
+    - Medium/Fast speed, Medium Damage, bonus to spells
 *  Dagger
-*   - Very fast speed, medium damage, bonus to stats/spells
+    - Very fast speed, medium damage, bonus to stats/spells
 *  Crossbow
-*   - Fast speed, Medium damage, bonus to stats/spells
+    - Fast speed, Medium damage, bonus to stats/spells
 *  Wand
-*   - Offhand, totem, trinket, sigil, rune, tech, bonus to stats/spells
+    - Offhand, totem, trinket, sigil, rune, tech, bonus to stats/spells
 
 ### Stats
 *  -Health
