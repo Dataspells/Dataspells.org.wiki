@@ -1,6 +1,6 @@
  ### Controls
 *  -WASD Movement
-*  -Mouse to aim/Fire/select target
+*  -Mouse to aim/fire/select target
 *  -Assign controls in settings
 *  -E to interact/talk
 
@@ -19,25 +19,28 @@
 ### Combat
 *  -Combat is medium paced
 *  -Damage spells have small charge up, melee attack have swing time and require varying accuracy.
-*  -Players begin with 150 health and 10 Armor points from the basic armor set they recieve in the beginning of the game.
-*  -Stats will scale to a speficifc cap and improving comabt ability will require different talents, armor combonations, zones controlled by   Guild/Alliance, group status/rank, Partner status/current partner.
-*  -When a player dies he will respawn in one of several nearby graveyards, a guild graveyard within a makeshift node city, can wait to be     ressurected, their body can be ressurected by a Death spell at 30% effectiveness, or may be destroyed by magic. If corpse is destroyed or   possessed player goes back to graveyard.
-*  -Upon killing a player you will gain experience in whatever skills were used to kill the target, Divded evenly by all skills. 
-*    For example: Player is killed with Ice, Death, Fire spells and Sword and shield. All 5 of these skills will recieve exp distributed at     20%
-*   -Death results in a percent of crafting loot lost depending on how much stronger your oppnenet was. *If a weak player kills a strong        player, they drop more loot.
+*  -Players begin with 150 health and 10 Armor points from the basic armor set they receive in the beginning of the game.
+*  -Stats will scale to a specific cap and improving combat ability will require different talents, armor combinations, zones controlled by   
+    Guild/Alliance, group status/rank, Partner status/current partner.
+*  -When a player dies he will respawn in one of several nearby graveyards, a guild graveyard within a makeshift node city, can wait to be     
+    resurrected, their body can be resurrected by a Death spell at 30% effectiveness, or may be destroyed by magic. If corpse is destroyed or   possessed 
+    player goes back to graveyard.
+*  -Upon killing a player you will gain experience in whatever skills were used to kill the target, Divided evenly by all skills. 
+*    For example: Player is killed with Ice, Death, Fire spells and Sword and shield. All 5 of these skills will receive exp distributed at     20%
+*   -Death results in a percent of crafting loot lost depending on how much stronger your opponent was. *If a weak player kills a strong        player, they drop more loot.
 *  -Killing a player from an active enemy faction results in points for your Guild/Alliance.
 *  -Destroying Enemy buildings results in EXP for your guild/alliance.
 *  -Killing anything results in points for your Team/Partner
 
  
 ### Skills/Spells
-*  -Skills will level indidividually giving small % Bonuses to one (Damage, Accuracy, Ignore Resist) each level up.
+*  -Skills will level individually giving small % Bonuses to one (Damage, Accuracy, Ignore Resist) each level up.
 *  -Magic Classes
 *   Fire, Ice, Death, Entropy, Nature
 *  -Fire: Damage over time, leave burning residuals, Summon demons, burn stun (Fire is also Thunder)
 *  -Ice: AOE, slow, freeze, slippery surface, summon ice goblins
-*  -Death: Some skills require corpses, Summon undead/deamons, curses, Damage over Time
-*  -Entropy: Slow time in specific areas, teleport, summon, shields, debuff, mind control, disoriant
+*  -Death: Some skills require corpses, Summon undead/demons, curses, Damage over Time
+*  -Entropy: Slow time in specific areas, teleport, summon, shields, debuff, mind control, disorient
 *  -Nature: Healing, Can grow plants in one place over a short period during combat, like an engineer in TFC2, Summon beasts, cleansing,  poison
 *  - Melee Classes
 *   Sword, Shield, Halberd, Crossbow, Dagger, Mace, Wand, Offhand
@@ -49,11 +52,11 @@
 Item Rarity:
 *  -Trash tier: Exists to be sold or traded for random resources
 *  -Tier F gear: New player gear, infrequently found on monsters, purchased from vendors.
-*  -Tier D gear: First set players will be able to craft, aquire from quests, purchased from vendors, loot from low level wild monsters. All pieces equally easy to aqcuire since they will be grown out of quickly.
-*  -Tier C gear: Slightly complicated crafting requirements, aqcuire from quests, certain pieces can be purchased from vendors, loot from High level wild monsters.
+*  -Tier D gear: First set players will be able to craft, acquire from quests, purchased from vendors, loot from low level wild monsters. All pieces equally easy to acquire since they will be grown out of quickly.
+*  -Tier C gear: Slightly complicated crafting requirements, acquire from quests, certain pieces can be purchased from vendors, loot from High level wild monsters.
 *  -Tier B Gear: Complicated to craft, very few pieces acquired from quests, very few peices can randomly be found on vendors, loot from low/high level invasion monsters.
 *  -Tier A Gear: Very complicated crafting requirements, only 1 piece a month can be acquired through quests per a month, cant be bought from vendors, loot from high level invasion monsters. 
-*  -Tier S Gear: Extremely complicated crafting requirements (Must be crafted on corpse of dead boss, under siege, at certain times, certain locations, variables can mutate results so they are always slightly different.) Cannot be aquired through quests, can be found on vendors extremely rarely, very rarely drops on invasion bosses. If so, 3 will drop but a player can only loot one per an instance. Boss is typically harder or has extra skills.
+*  -Tier S Gear: Extremely complicated crafting requirements (Must be crafted on corpse of dead boss, under siege, at certain times, certain locations, variables can mutate results so they are always slightly different.) Cannot be acquired through quests, can be found on vendors extremely rarely, very rarely drops on invasion bosses. If so, 3 will drop but a player can only loot one per an instance. Boss is typically harder or has extra skills.
 
 ### Armor Sets
 *  -Each armor set has 5 pieces. 
@@ -67,7 +70,7 @@ Item Rarity:
 *  -Swords
 *   - Medium/high damage, Medium speed, Some for melee, some for magic
 *  -Shields
-*   - Heavy defence/resistence inscrease, bonus to Spells/Wands/Crossbows
+*   - Heavy defense/resistance increase, bonus to Spells/Wands/Crossbows
 *  -Maces
 *   - Heavy AOE damage, Slow speed, bonus to healing + all spells
 *  -Halberd
@@ -86,10 +89,10 @@ Item Rarity:
 *  -Movement speed
 *  -Attack Speed
 *  -Cast Speed
-*  -Spell resistence *For each class. Death, Fire, Ice, Entropy, Nature
-*  -Melee resistence
-*  -Ranged resistence
-*  -Curse resistence
+*  -Spell resistance *For each class. Death, Fire, Ice, Entropy, Nature
+*  -Melee resistance
+*  -Ranged resistance
+*  -Curse resistance
 
 ### Currency
 *  -One currency per a zone type. Meth bear jungle, Checkerboard Jesterland, Hells Arcade, Trippy Shadowlands, 
@@ -142,9 +145,9 @@ Item Rarity:
 *     always drop an item.
 *   - Weak invasion monsters, spawn constantly throughout invasion, sometimes drop items.
 *   - Strong invasion monster, begin to spawn after invasion has gone on for a while, sometimes drop items.
-*   - Invasion bosses, spawn after an invasian has been sustained from monsters for 2 hours, spawn ater an invasion has been sustained from 
-*     monsters+players for 1.5 hours. Up to 5 bosses can spawn. Up to 3 at a time.
-*   - Invasion gods, spawn when an invasion has been successfully defeated and there are atleast 5 players involved with full tier A armor. If god spawns 
+*   - Invasion bosses, spawn after an invasion has been sustained from monsters for 2 hours, spawn after an invasion has been sustained from 
+*     monsters + players for 1.5 hours. Up to 5 bosses can spawn. Up to 3 at a time.
+*   - Invasion gods, spawn when an invasion has been successfully defeated and there are at least 5 players involved with full tier A armor. If god spawns 
 *     always drop tier S loot on 1 invasion boss.
 
 ### Bazaar
@@ -162,22 +165,22 @@ Item Rarity:
 *  -Partners have small combined talent trees.
 
 ### Groups
-*  -Up to 6 players can join a group at a time, bonuses are given to the length of the groups existence with the same players and the amount of killing/damage/healing is done throughtout the existence of the group. If a player leaves a fraction of that groups bonus expires depending in their contribution. Groups have small talent Trees. No more than 3 tiers.
+*  -Up to 6 players can join a group at a time, bonuses are given to the length of the groups existence with the same players and the amount of killing/damage/healing is done throughout the existence of the group. If a player leaves a fraction of that groups bonus expires depending in their contribution. Groups have small talent Trees. No more than 3 tiers.
 
 ### Guilds
-*  -Guilds may consist of up to 50 Players, until upgraded with currency/resoruces/guild exp. Guilds have talent trees. 
+*  -Guilds may consist of up to 50 Players, until upgraded with currency/resources/guild exp. Guilds have talent trees. 
 
 ### Alliances
-*  -Alliances may consist of up to 3 Guilds, more guilds may be added as alliance increases in rank. Allianes have a medium sized talent tree regarding economic, base building and aesthetic functions. 
+*  -Alliances may consist of up to 3 Guilds, more guilds may be added as alliance increases in rank. Alliances have a medium sized talent tree regarding economic, base building and aesthetic functions. 
 
 ### Node Control
 *  -The main focus of the game is for alliances to control all nodes in all zones
 *  -Each zone has 2-7 different nodes to control
 *  -Each node can be captured by other players or by NPC invading monsters
 *  -One player can take the role of commander and in a 'Real time strategy game' base building role.
-*   - This player has access to contructing 3 tiers of buildings, all which give access to more buildings and player upgrades that last as     long as the 
+*   - This player has access to constructing 3 tiers of buildings, all which give access to more buildings and player upgrades that last as     long as the 
 *     base exists.
-*   - The buildings are costructed on a grid surface that is unique for every node. 
+*   - The buildings are constructed on a grid surface that is unique for every node. 
 *   - Command center, Walls, barracks ( To spawn units ), Towers, misc buildings for upgrades.
 *   - Every node will have one unique building with unique stats
 
