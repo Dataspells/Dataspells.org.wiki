@@ -67,19 +67,19 @@ Item Rarity:
 *  -Armor can be looted from NPCs, lower level npcs drop trash armor, Invading mobs and bosses will drop rarer pieces, materials for crafting rare sets and schematics for weapons as well as other armor components. 
 
 ### Weapons
-*  -Swords
-*   - Medium/high damage, Medium speed, Some for melee, some for magic
-*  -Shields
+*  Swords
+*  - Medium/high damage, Medium speed, Some for melee, some for magic
+*  Shields
 *   - Heavy defense/resistance increase, bonus to Spells/Wands/Crossbows
-*  -Maces
+*  Maces
 *   - Heavy AOE damage, Slow speed, bonus to healing + all spells
-*  -Halberd
+*  Halberd
 *   - Medium/Fast speed, Medium Damage, bonus to spells
-*  -Dagger
+*  Dagger
 *   - Very fast speed, medium damage, bonus to stats/spells
-*  -Crossbow
+*  Crossbow
 *   - Fast speed, Medium damage, bonus to stats/spells
-*  -Wand
+*  Wand
 *   - Offhand, totem, trinket, sigil, rune, tech, bonus to stats/spells
 
 ### Stats
