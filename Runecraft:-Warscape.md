@@ -181,15 +181,15 @@ Item Rarity:
 *   - Command center, Walls, barracks ( To spawn units ), Towers, misc buildings for upgrades.
 *   - Every node will have one unique building with unique stats
 
-### Options
-### Chat
-### Multiplayer
-### Music
-### Guide
-### Social Media
-### Update Schedule
-### Funding
-### Devs
-### Balance
-### Community
-### Story
+1. ### Options
+1. ### Chat
+1. ### Multiplayer
+1. ### Music
+1. ### Guide
+1. ### Social Media
+1. ### Update Schedule
+1. ### Funding
+1. ### Devs
+1. ### Balance
+1. ### Community
+1. ### Story
