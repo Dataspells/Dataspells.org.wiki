@@ -1,5 +1,5 @@
 ### Welcome to the Dataspells.org wiki!
-![Home screen](https://i.imgur.com/81pORhV.png)
+ 
 # - What is Dataspells?
 Dataspells is web based platform that takes the most beloved and recognized features of the old-school internet and merges them comfortably with contemporary tools and our own uniquely developed features.
 
@@ -36,7 +36,7 @@ Dataspells is web based platform that takes the most beloved and recognized feat
 
 - Storefronts. Allow users to sell shit through our interface IE 'Neopets' storefronts, what can be sold is still to be decided.
 
-![Dataspells.org Canvas](https://i.imgur.com/zak3CIz.png)
+ 
 
 
 **------Current------**
