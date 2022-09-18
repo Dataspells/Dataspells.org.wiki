@@ -47,7 +47,22 @@
  
 
 ### Talents
- -See Talent tree
+* Nature + Entropy = Geomancer 
+- ( Moving earth around, manifesting plant stuff better)
+* Entropy + Fire = Pyromancer 
+- (Creating rings of fire, summon flaming imps, imbue weapon with fire)
+* Nature + Entropy + Fire = Hellwalker 
+- (Summons Demons, creates small volcanos that ooze lava,  ring of molten spikes, Fire Armor enchants)
+
+* Fire + Ice = Elementalist 
+- (Slows, Dots, burning slicks)
+* Entropy + Fire + Ice = Realm Drifter 
+- (Summon void imps, Hell blizzard, Freeze top half -  burn bottom - no name yet)
+
+* Ice + Death = Necromancer 
+- (Create frozen corpse barriers, Poison snow, create slick of ice surrounded by jagged bones)
+* Ice + Death + Fire = Warlock 
+- ( Summon Demons, warlock stuff)
 
 Item Rarity:
 *  -Trash tier: Exists to be sold or traded for random resources
