@@ -42,14 +42,14 @@ Dataspells is web based platform that takes the most beloved and recognized feat
 **------Current------**
 - So far we have the framework being developed at https://dataspells.org and the 'infinite canvas/drawing tool' just about finished. 
 
-![Framework](https://i.imgur.com/xsZr4xc.png)
+ 
 
 
 **------Next------**
 - Styling
 - Chatroom implementation
 
-![Spellcards](https://i.imgur.com/Vwn96uW.png)
+ 
 
 **------Beta------**
 - Canvas Implemented
@@ -60,12 +60,12 @@ Dataspells is web based platform that takes the most beloved and recognized feat
 - Scrolling canvas
 - Save Dataspell
 
-![dataspells.org](https://i.imgur.com/bajo6LK.gif)
+ 
 
 **------Distant------**
 - Everything not listed in Beta/Next
 - Dataspells WEBMMO
 
-![dataspells.org](https://i.imgur.com/JFQjMCH.png)
+ 
 
-![dataspells.org](https://i.imgur.com/ZojSRp1.png)
+ 
