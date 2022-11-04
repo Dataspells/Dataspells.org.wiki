@@ -1,4 +1,4 @@
-Nether World Online (NWO) is the lovechild of several classic 'Web Browsing & Gaming Experiences', combined into a one of a kind platform that can be described at an  2.5D MMORPG with The ability to Socialize/Network/Organize/Advertise topics of your choice within personalized player and guild "Taverns".
+Nether World Online (NWO) is the lovechild of several classic 'Web Browsing & Gaming Experiences', combined into a one of a kind platform that can be described as a 2.5D MMORPG. It's key functions being the ability to Socialize/Network/Organize/Advertise media of your choice within a personalized "Tavern"
  
 # The Tavern #
 - List purpose, uses of tavern
