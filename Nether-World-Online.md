@@ -4,7 +4,7 @@ Nether World Online (NWO) is the lovechild of several classic 'Web Browsing & Ga
 - List purpose, uses of tavern
 
 # The Game #
-
+- Basic Game features, commander, units, ect. Save deep info for bottom
 
 # Spellcards #
 - Taverns are individually listed in a vertically scrolling catalogue on the main page of the website.
