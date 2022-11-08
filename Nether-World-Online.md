@@ -1,4 +1,4 @@
-Nether World Online (NWO) is the lovechild of several classic 'Web Browsing & Gaming Experiences', combined into a one of a kind multimedia/gaming experience. It's key functions being the ability to Socialize/Network/Organize/Advertise several types of media elements within a personalized "Tavern" customized by the user.  >accompanied MMORPG aspect of the website.  
+Nether World Online (NWO) is the lovechild of several classic 'Web Browsing & Gaming Experiences', combined into a one of a kind multimedia/gaming experience. It's key functions being the ability to Socialize/Network/Organize/Advertise several types of media elements within a personalized "Tavern" that can be extensively customized by the user.  >accompanied MMORPG aspect of the website.  
 
 # The Tavern #
  yourself or a guild of players in the accompanied MMORPG aspect of the website.  
@@ -37,22 +37,22 @@ Nether World Online (NWO) is the lovechild of several classic 'Web Browsing & Ga
   - File storage/browsing system
   - Inhouse API for developing games and other functions
 
-------Current------
+# Current #
 So far we have the framework being developed at https://dataspells.org/ and the 'infinite canvas/drawing tool' just about finished.
 
-------Next------
+# Next #
 Styling
 Chatroom implementation
 
-------Beta------
+# Beta #
 Canvas Implemented
 Chatrooms finished
 Spellcards Customizable
 
-Drawing tools
+# Drawing tools #
 Scrolling canvas
 Save Dataspell
 MMORPG Multiplayer Demo
 
-------Distant------
+# Distant #
 Everything not listed in Beta/Next
