@@ -11,7 +11,7 @@ Nether World Online (NWO) is the lovechild of several classic 'Web Browsing & Ga
 - Various personalized aesthetics can be changed depending on what features the tavern has unlocked/acquired by the user. 
 
 # The Canvas #
-- Within each new tavern there a is a blank "Canvas" in which Users have the freedom to Design a personalized space for purpose they desire. 
+- Within each new tavern there a is a blank "Canvas" in which Users have the freedom to Design a personalized space for any purpose they desire. 
 - Each Canvas can scroll in any any direction on a 2D plane, infinitely.
 - There are Dozens of tools/APIs within the Canvas such as: 
   - All elements are modular and can be locked and unlocked anywhere on the Canvas
