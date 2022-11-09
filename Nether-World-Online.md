@@ -88,27 +88,34 @@ World Bosses & Gods
 
  
 ### Skills/Spells
-*  -Skills will level individually giving small % Bonuses to one (Damage, Accuracy, Ignore Resist, etc.) each level up.
-*  -Magic Classes
-*   Heat, Cold, Death, Entropy, Nature, Earth, Light, Air, Time, Dark, Aether
-*  -Fire: Damage over time, leave burning residuals, Summon demons, burn stun (Fire is also Thunder)
-*  -Ice: AOE, slow, freeze, slippery surface, summon ice goblins
-*  -Death: Some skills require corpses, Summon undead/demons, curses, Damage over Time
-*  -Entropy: Slow time in specific areas, teleport, summon, shields, debuff, mind control, disorient
-*  -Nature: Healing, Can grow plants in one place over a short period during combat, like an engineer in TFC2, Summon beasts, cleansing,  poison
-*  - Melee Classes
-*  -
-*  -
-*  -
-*  -
-*  -
-*  -
-*  -
-*  -
-*  -
-*  -
-*   Sword, Shield, Halberd, Crossbow, Dagger, Mace, Wand, Offhand
- 
+*  Skills will level individually giving small % Bonuses to one (Damage, Accuracy, Ignore Resist, etc.) each level up.
+
+Magic Skills
+*  - Fire: Damage over time, leave burning residuals, Summon demons, burn stun (Fire is also Thunder)
+*  - Ice: AOE, slow, freeze, slippery surface, summon ice goblins
+*  - Death: Some skills require corpses, Summon undead/demons, curses, Damage over Time
+*  - Entropy: Slow time in specific areas, teleport, summon, shields, debuff, mind control, disorient
+*  - Nature: Healing, Can grow plants in one place over a short period during combat, like an engineer in TFC2, Summon beasts, cleansing,  poison
+*  - Gravity:
+*  - Earth:
+*  - Light:
+*  - Air:
+*  - Time:
+*  - Dark:
+*  - Aether:
+
+Combat Skills
+*  - Daggers:
+*  - Swords:
+*  - Halberd:
+*  - Shield:
+*  - Hand to Hand:
+*  - Wands:
+*  - Ranged:
+*  - Staffs:
+*  - Trinkets:
+*  - Artifacts:
+*  - Traps: 
 
 ### Talents
 * Nature + Entropy = Geomancer 
@@ -123,13 +130,13 @@ World Bosses & Gods
 * Entropy + Fire + Ice = Realm Drifter 
 - (Summon void imps, Hell blizzard, Freeze top half -  burn bottom - no name yet)
 
-* Ice + Death = Necromancer 
+* Ice + Death = Wasteland Mage
 - (Create frozen corpse barriers, Poison snow, create slick of ice surrounded by jagged bones)
 * Ice + Death + Fire = Warlock 
 - ( Summon Demons, warlock stuff)
 
 Item Rarity:
-*  -Trash tier: Exists to be sold or traded for random resources
+*  -Junk tier: Exists to be sold or traded for random resources
 *  -Tier F gear: New player gear, infrequently found on monsters, purchased from vendors.
 *  -Tier D gear: First set players will be able to craft, acquire from quests, purchased from vendors, loot from low level wild monsters. All pieces equally easy to acquire since they will be grown out of quickly.
 *  -Tier C gear: Slightly complicated crafting requirements, acquire from quests, certain pieces can be purchased from vendors, loot from High level wild monsters.
@@ -138,8 +145,8 @@ Item Rarity:
 *  -Tier S Gear: Extremely complicated crafting requirements (Must be crafted on corpse of dead boss, under siege, at certain times, certain locations, variables can mutate results so they are always slightly different.) Cannot be acquired through quests, can be found on vendors extremely rarely, very rarely drops on invasion bosses. If so, 3 will drop but a player can only loot one per an instance. Boss is typically harder or has extra skills.
 
 ### Armor Sets
-*  -Each armor set has 5 pieces. 
-*  -Each piece of armor belongs to a complete set
+*  -Each armor set has 5-10 pieces. 
+*  -Each piece of armor belongs to a complete set, There are very few random Items
 *  -Each piece of matching armor worn gives a bonus to one or several different skills/stats/abilities
 *  -Full sets of armor will give access to a exclusive skill, spell, ability or bonus unique to that set.
 *  -Full sets of armor will give some sort of cosmetic bonus like a glow, foot prints, wings, ect.
