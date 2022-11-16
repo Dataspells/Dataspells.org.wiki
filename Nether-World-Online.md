@@ -1,8 +1,5 @@
 Nether World Online (NWO) is the lovechild of several classic 'Web Browsing & Gaming Experiences', combined into a one of a kind multimedia/gaming experience. It's key functions being the ability to Socialize/Network/Organize/Advertise several types of media elements within a personalized "Tavern" that can be extensively customized by the user. 
 
-# The Tavern #
- yourself or a guild of players in the accompanied MMORPG aspect of the website.  
-
 # Spellcards #
 - Taverns are individually listed in a vertically scrolling catalogue on the main page of the website.
 - Each Tavern has a unique "Spellcard" displayed in one of 5 scrolling columns.
