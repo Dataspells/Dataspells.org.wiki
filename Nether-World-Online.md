@@ -40,8 +40,8 @@ Obscure Talent tree
 15 equipment slots
 Skill bar with 26 slots
 All skills are Items and most can be traded
-- 12 Magic
-- Physical
+12 Elemental Magic skill types
+12 Combat Oriented skill types
 Zone Control
 Commander Mode
 - Tower defense - Zone Specific Node control
