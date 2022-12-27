@@ -5,7 +5,7 @@ Developed by: Team Leviathan
 # Game Description:
 Nether World Online is a fast-paced, PVP-focused MMORPG set in the fantastical realm of the Netherworld. Players will form and join guilds, competing for control of instanced zone maps and battling enemy NPCs and other players. With a variety of magic and combat skills to choose from, players will be able to tailor their character to fit their playstyle and strategy. In-game communication is available through a chat function and the official Nether World Online Discord server. The game is free to play, with optional microtransactions for cosmetic items and special in-game items. Updates and expansions are planned for the future.
 
-** "Conquer the Netherworld and claim your place among the gods in Nether World Online"**
+##  "Conquer the Netherworld and claim your place among the gods in Nether World Online"
 
 # Our Team
 Team Leviathan is a small, independent game development team that is passionate about creating unique and engaging games that are free from the constraints of big publishers and corporate interference. They believe that games should be made for the love of the craft, and that players deserve to have a say in the direction of the games they play.
