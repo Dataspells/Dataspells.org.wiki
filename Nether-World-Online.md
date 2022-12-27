@@ -22,4 +22,22 @@ Developed by: Team Leviathan
 
  With its rich and immersive world, dynamic combat and platforming gameplay, and deep character customization options, Nether World Online offers endless hours of fun and excitement for players of all skill levels. Whether you're a seasoned MMO veteran or new to online gaming, there's something for everyone in the world of Nether World Online.
 
+# Target Audience
+Nether World Online is a game that is designed to appeal to a wide range of players, regardless of their age, skill level, or gaming experience. Here are some of the reasons why every target demographic is likely to enjoy this game:
+
+* Older gamers: Nether World Online is a game that is designed to capture the spirit and excitement of classic MMOs and RPGs, with a focus on character customization, PVP combat, and immersive worlds. This is likely to appeal to older gamers who are looking for a game that is challenging and rewarding, yet still easy to pick up and play.
+* Casual gamers: With its fast-paced, PVP-focused gameplay, Nether World Online is an ideal game for casual gamers who may not have as much time to dedicate to grinding and leveling up as more hardcore players. The game's ease of access to combat and ability to join a group or guild and start gaining experience right away make it a great choice for those who are looking for a fun and engaging online multiplayer experience.
+* Younger audiences: Nether World Online is likely to be particularly popular with younger audiences, particularly those in their late teens and early twenties. With its rich and immersive world, engaging character customization options, and dynamic combat and platforming gameplay, the game is sure to appeal to players who enjoy fantasy and action-oriented games.
+Overall, Nether World Online is a game that is designed to be fun and accessible for players of all skill levels and experience. Whether you're a seasoned MMO veteran or just starting out in the world of online gaming, there's something for everyone in the world of Nether World Online.
+
+
+# Genre:
+Nether World Online (NWOnline) is a game that combines elements of several different genres, including:
+
+* Massively multiplayer online role-playing game (MMORPG): NWOnline is an online game that allows players to join a shared virtual world, where they can create and customize their own characters, interact with other players, and explore a vast and immersive game world.
+* Platformer: NWOnline features platforming gameplay, which allows players to jump, climb, and navigate through the game world using various movement mechanics such as running, dashing, wall jumping, and teleporting.
+*Fantasy: NWOnline is set in a fantasy world, where players can encounter all sorts of mythical creatures, magical powers, and ancient artifacts. The game features a rich and immersive world that is full of mystery, danger, and adventure.
+*Action: NWOnline features fast-paced combat and action gameplay, where players can use a variety of magical and physical abilities to defeat enemies and complete quests.
+Overall, NWOnline is a game that combines elements of several different genres to create a unique and engaging online gaming experience.
+
 
