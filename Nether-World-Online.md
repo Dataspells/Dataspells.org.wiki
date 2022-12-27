@@ -39,6 +39,7 @@ Nether World Online (NWOnline) is a game that combines elements of several diffe
 * Platformer: NWOnline features platforming gameplay, which allows players to jump, climb, and navigate through the game world using various movement mechanics such as running, dashing, wall jumping, and teleporting.
 * Fantasy: NWOnline is set in a fantasy world, where players can encounter all sorts of mythical creatures, magical powers, and ancient artifacts. The game features a rich and immersive world that is full of mystery, danger, and adventure.
 * Action: NWOnline features fast-paced combat and action gameplay, where players can use a variety of magical and physical abilities to defeat enemies and complete quests.
+
 Overall, NWOnline is a game that combines elements of several different genres to create a unique and engaging online gaming experience.
 
 
