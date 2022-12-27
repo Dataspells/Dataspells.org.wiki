@@ -16,7 +16,7 @@ Developed by: Team Leviathan
 – null
 
 # Game Overview:
- Nether World Online is a fast-paced, PVP-focused MMORPG set in a fantastical world of magic and adventure. Players take on the role of gods-in-training, tasked with protecting a new dimension from the forces of darkness. To do this, they will need to explore the vast and varied zones of the Netherworld, defeat powerful enemies, and master a wide range of magic and combat skills.
+ Nether World Online is a fast-paced, PVP-focused MMORPG set in a fantastical world of magic and adventure. Players take on the role of gods-in-training, tasked with defeating each other to prove who is worthy of protecting their own dimension. To do this, they will need to explore the vast and varied zones of the Netherworld, defeat powerful enemies, rival players, and master a wide range of magic and combat skills.
 
  In addition to traditional PVP gameplay, Nether World Online also features a unique guild-based system that allows players to control and defend instanced zone maps. Guilds can build bases and defend their territory from enemy players and NPC units, working together to capture and hold "Commander Nodes" that grant powerful bonuses and abilities.
 
