@@ -42,4 +42,18 @@ Nether World Online (NWOnline) is a game that combines elements of several diffe
 
 Overall, NWOnline is a game that combines elements of several different genres to create a unique and engaging online gaming experience.
 
+# General Plot
+The lore of NWOnline is centered around the concept of the netherworld, a neutral realm where souls of heroes from various dimensions are brought after their death. These souls are given the opportunity to test their strength and power in the netherworld, with the goal of becoming powerful enough to protect their own dimensions. The netherworld is home to a diverse range of creatures and beings, including gods from various ancient dimensions, who are responsible for the administration and management of the realm.
+
+At the heart of the netherworld is the "pearl of darkness", a bustling hub of activity filled with shops, bazaars, taverns, cafes and vendors. This area is home to a lush, exotic garden filled with rare plants and creatures from across the netherworld.
+
+Accessing other dimensions is difficult, as some can only be accessed through teleportation or randomly spawning portals. Some dimensions can only be accessed when a god dies, while others require special keys or artifacts to enter.
+
+The environment of NWOnline is varied, with different dimensions featuring their own unique landscapes and environments. Some dimensions are lush and verdant, while others are dark and foreboding. There are also dimensions that are entirely artificial, created by powerful beings or civilizations.
+
+Overall, the lore of NWOnline is rich and complex, with many layers and stories waiting to be discovered by players.
+
+
+
+
 
